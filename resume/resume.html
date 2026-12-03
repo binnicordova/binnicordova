@@ -22,7 +22,8 @@
   STRUCTURE: Harvard resume standard (Harvard OCS, experienced-professional
   variant). The rules this document is held to, so edits do not drift out of
   it:
-    - Section order: Summary, Experience, Education, Open Source, Skills.
+    - Section order: Summary, Experience, Education, Open Source, AI Hackathon
+      Projects, Skills.
       Education sits BELOW experience because eight years of shipped work is
       the stronger asset; the student-facing Harvard layout puts education
       first, and swapping the two <section> blocks is all that takes.
@@ -120,7 +121,9 @@
   (state management, 411 downloads); 4 expo-feedback-ai (AI agent closing the
   loop from user feedback to a shipped change); 5 expo-orbs (AI and agent UI
   loading indicators); 6 expo-logs (field diagnostics a user can send to support). expo-useanimations and iphone-duo-expo-rn are
-  UI polish with the weakest fit, so they share one "Also published" line.
+  UI polish with the weakest fit. Since 2026-11-18 only the biometric package
+  keeps a description; the rest share one "Also published" line to make room
+  for AI HACKATHON PROJECTS.
   Every package is MIT licensed (checked against the registry).
 
   GROWTH FIGURES (confirmed 2026-11-02): each is stated as what happened on his
@@ -135,11 +138,40 @@
   so "during his time", never "grew"). Coca-Cola AI: support team tasks
   automated with a Claude multi-agent system; Jira tickets taken to releases.
 
-  APP STORE LINK: the candidate supplied
+  OWN APPS (2026-11-06; recounted 2026-11-18): 16 apps on the Google Play
+  developer page (play.google.com/store/apps/developer?id=BinniCordova.com),
+  which includes both Mimikai apps (com.mimikai.teacher, com.mimikai.tv).
+  3 run Claude Opus 5.5 with Vision Camera and LLM features, 13 built alone. "Built solo in under 4 weeks" is confirmed for the
+  13 only. The section is titled OPEN SOURCE at his request, with App Stores and
+  Expo Modules as its two entries.
+
+  APP STORE LINK (removed from the page 2026-11-06): the candidate supplied
   https://apps.apple.com/us/iphone/search?term=BinniCordova.com. It is a SEARCH
   URL, not a developer page, and on 2026-09-30 it returned unrelated apps
   (TikTok, AI chat apps) rather than the candidate's. Replace it with the real
   developer URL (apps.apple.com/us/developer/<name>/id<number>) when known.
+
+  AI HACKATHON PROJECTS (added 2026-11-18): no team sizes; each line claims
+  only what he built. Sources and limits:
+    - NASAT.space: github.com/binnicordova/ai-NASA-hackathon and his LinkedIn
+      post of 2026-11-17. He was the full-stack engineer (25 of 35 commits).
+      2,168,246 detections, 26 years, 1,890 districts and the 2027 forecast are
+      from the README and the post. The 89.9% to 15.1% harmonization is the
+      team's result, so it stays off. The web app is TypeScript, Vite and
+      Leaflet, not React. Canada, California and Australia are where it can be
+      applied, not where it runs. Global nominees are announced 2026-12-03: add
+      "Global Nominee" if named.
+    - Mimikai: github.com/binnicordova/projectplay-ai-amazon-hackathon, live on
+      Google Play (1+ installs, so no install figure). About $75 per classroom
+      is the README's cost. PRs 141 and 142 to AmazonAppDev/react-native-multi-
+      tv-app-sample were open, not merged, on 2026-11-18: "sent to".
+      No "3,000 kids" and no adaptive "AI pet" (not in the repo).
+    - Braspi: github.com/binnicordova/BRASPER-IATHON; his part is the
+      iathon-fintech app (Expo, LangGraph agent, Cloud Functions). 24/7 is in
+      the README; 4 to 1 manual steps is the design target, hence "designed
+      to". No "1,000 sales a day" and no "instead of humans": an advisor still
+      approves every payment.
+  To fit two pages the JasperReports bullet and the Practices skills row went.
 -->
 <style>
   @page { size: 8.5in 11in; margin: 36pt 54pt; }
@@ -269,7 +301,7 @@
   <li>Builds products from zero: helped take Ita&uacute;'s ITU app to 50,000+ downloads and Platanitos to 500,000+, and took Coca-Cola's offline ordering from zero to 500+ orders a month.</li>
   <li>Delivers at scale: 1,350,000+ orders a month for 1,500+ field sellers on unreliable connections, millions of NFL+ viewers on mobile, web, and smart TVs, and secure banking workflows for 100,000+ users.</li>
   <li>Owns delivery end to end: proposes designs and refines them with a software architect, implements serverless AWS services and offline-first clients, reviews code, owns store releases, and has mentored engineers.</li>
-  <li>Ships independently and with AI: 13 apps through the App Store and Play Store publishing lifecycle, each built solo with AI in under 4 weeks; 9 open-source npm packages; and a supervised multi-agent system that automated support tasks and took Jira tickets to release.</li>
+  <li>Ships independently and with AI: 16 apps on Google Play, 9 open-source npm packages, 3 AI hackathon products in 2026, and a supervised multi-agent system that took Jira tickets to release.</li>
 </ul>
 
 <h2>PROFESSIONAL EXPERIENCE</h2>
@@ -332,40 +364,43 @@
   <ul>
     <li>Implemented 500+ forms for patients' hospital records used by doctors, in a system that started with none, built with Angular 2, Bootstrap, and SQL.</li>
     <li>Built medical reporting and annotation systems for clinical documentation and review.</li>
-    <li>Implemented JasperReports document generation with cross-functional engineering teams in Italy and Germany.</li>
   </ul>
 </div>
 
 <h2>EDUCATION</h2>
-<div class="job__head"><span>TECSUP</span><span class="job__loc">Peru</span></div>
+<div class="job__head"><span>TECSUP University</span><span class="job__loc">Peru</span></div>
 <div class="job__sub"><span class="job__role">Certificate, Software Architecture</span><span class="job__dates">Apr 2025 - Nov 2025</span></div>
 <div class="job" style="margin-top:6pt">
-  <div class="job__head"><span>Instituto Tecnol&oacute;gico Trentino Juan Pablo II</span><span class="job__loc">Peru</span></div>
+  <div class="job__head"><span>Trentino Tech Institute</span><span class="job__loc">Peru</span></div>
   <div class="job__sub"><span class="job__role">Bachelor's Degree, Computer Science</span><span class="job__dates">Mar 2013 - Dec 2015</span></div>
 </div>
 
-<h2>INDEPENDENT PRODUCTS &amp; OPEN SOURCE</h2>
-<div class="job__head"><span><a href="https://play.google.com/store/apps/developer?id=BinniCordova.com">play.google.com/store/apps/developer?id=BinniCordova.com</a></span><span class="job__dates">13 apps, 1,000+ installs/month</span></div>
-<div class="job__head"><span><a href="https://apps.apple.com/us/iphone/search?term=BinniCordova.com">apps.apple.com/us/iphone/search?term=BinniCordova.com</a></span></div>
-<p class="job__note">Thirteen React Native and Expo apps for iOS and Android (several also on web), each built alone with Claude Sonnet 5.5, Opus 5.5, and OpenAI Terra; releases automated with CI/CD and EAS over-the-air updates.</p>
-<div class="job" style="margin-top:6pt">
-<div class="job__head"><span><a href="https://www.npmjs.com/~binnizenobiocordovaleandro">npmjs.com/~binnizenobiocordovaleandro</a></span><span class="job__dates">9 packages, MIT, 1,600+ downloads in 30 days</span></div>
+<h2>OPEN SOURCE</h2>
+<div class="job__head"><span>App Stores: <a href="https://play.google.com/store/apps/developer?id=BinniCordova.com">play.google.com/store/apps/developer?id=BinniCordova.com</a></span><span class="job__dates">16 apps, 1,000+ installs/month</span></div>
 <ul>
-  <li><span class="pkg">react-native-check-biometric-changed</span> - Detects changed biometric enrolment on iOS and Android so an app can revoke a session before a new face or fingerprint inherits it. Swift and Kotlin, zero dependencies; 1,900+ downloads.</li>
-  <li><span class="pkg">expo-go-boilerplate</span> - Starter for Expo and React Native apps with Expo Router, Jotai, Storybook, Jest, Biome, EAS builds and updates, and built-in AI agent skills. One codebase for iOS, Android, web, and TV.</li>
-  <li><span class="pkg">expo-feedback-ai</span> - In-app feature-request board for Expo apps: users vote and an AI agent builds the top idea.</li>
-  <li><span class="pkg">Also published:</span> expo-atoms (state management), expo-orbs (AI loading indicators), expo-logs (file logger), expo-useanimations, iphone-duo-expo-rn.</li>
+  <li>3 apps run Claude Opus 5.5 with Vision Camera and LLM features for richer content and custom experiences.</li>
+  <li>13 React Native and Expo apps built alone to test architectures, released with CI/CD and EAS over-the-air updates.</li>
+</ul>
+<div class="job" style="margin-top:6pt">
+<div class="job__head"><span>Expo Modules: <a href="https://www.npmjs.com/~binnizenobiocordovaleandro">npmjs.com/~binnizenobiocordovaleandro</a></span><span class="job__dates">9 packages, MIT, 1,600+ downloads in 30 days</span></div>
+<ul>
+  <li><span class="pkg">react-native-check-biometric-changed</span> - Detects changed biometrics on iOS and Android; 1,900+ downloads.</li>
+  <li><span class="pkg">Also published:</span> expo-go-boilerplate, expo-feedback-ai, expo-atoms, expo-orbs, expo-logs, expo-useanimations, iphone-duo-expo-rn.</li>
 </ul>
 </div>
 
+<h2>AI HACKATHON PROJECTS (2026)</h2>
+<ul>
+  <li><span class="pkg">NASAT.space (NASA Space Apps):</span> built a wildfire early-warning platform that turns 2,168,246 NASA satellite fire detections into risk maps and 2027 forecasts for 1,890 districts of Peru, ready for Canada, California, or Australia, by orchestrating Claude Code AI agents on Google Cloud Run.</li>
+  <li><span class="pkg">Mimikai (Amazon Developer Hackathon):</span> turned a classroom projector into an offline touch wall for about $75 with Expo apps for Fire TV and phone, on-device AI pose tracking, and AI-written lessons; live on Google Play; 2 fixes sent to Amazon's TV sample.</li>
+  <li><span class="pkg">Braspi (IATHON Per&uacute;):</span> built a 24/7 AI sales agent that quotes remittances, designed to cut manual steps per sale from 4 to 1, as a LangGraph agent with tool calling on Firebase Cloud Functions.</li>
+</ul>
+
 <h2>SKILLS</h2>
-<p><b>Mobile &amp; Front-End:</b> Expo (managed and bare), React Native, Expo Modules, Turbo Modules, react-native-vision-camera frame processors, offline-first, SQLCipher SQLite; state management with Redux, Zustand, Jotai, Recoil; Angular, Bootstrap</p>
-<p><b>Programming Languages:</b> TypeScript, JavaScript, Swift, Kotlin, SQL</p>
-<p><b>Cloud &amp; Back-End:</b> AWS (Lambda, API Gateway with REST and GraphQL, DynamoDB, S3, SNS, SQS, Cognito, KMS, CloudWatch); serverless, multi-account microservices; Node.js; Google Cloud Platform (Firestore); Firebase; WebSockets</p>
-<p><b>DevOps &amp; CI/CD:</b> GitHub Actions, EAS Update (over-the-air), Bitrise, Jenkins, TestFlight, App Store Connect</p>
-<p><b>Testing, Security &amp; Observability:</b> Jest, Appium; secure storage (Keychain/Keystore), biometrics</p>
-<p><b>AI &amp; Agentic Engineering:</b> Claude Code, Claude Agent SDK, multi-agent orchestration, prompt engineering, spec-driven development, Multica.ai, Paperclip.ing, LangChain, LangGraph, LLM integration, on-device AI (TensorFlow Lite)</p>
-<p><b>Practices:</b> Agile delivery, Jira, design reviews, code review, mentoring, release ownership, documentation</p>
+<p><b>Mobile &amp; Front-End:</b> TypeScript, JavaScript, Swift, Kotlin, SQL; Expo (managed and bare), React Native, Expo Modules, Turbo Modules, react-native-vision-camera frame processors, offline-first, SQLCipher SQLite; state management with Redux, Zustand, Jotai; Angular</p>
+<p><b>Cloud &amp; Back-End:</b> AWS (Lambda, API Gateway with REST and GraphQL, DynamoDB, S3, SNS, SQS, Cognito, KMS, CloudWatch); serverless microservices; Node.js; WebSockets; Google Cloud (Cloud Run, Firestore), Firebase</p>
+<p><b>DevOps, CI/CD &amp; Testing:</b> Jest, Appium; secure storage (Keychain/Keystore), biometrics; GitHub Actions, EAS Update (over-the-air), Bitrise, Jenkins, TestFlight, App Store Connect</p>
+<p><b>AI &amp; Agentic Engineering:</b> Claude Code, Claude Agent SDK, multi-agent orchestration, prompt engineering, spec-driven development, LangChain, LangGraph, LLM integration, on-device AI (TensorFlow Lite)</p>
 <p><b>Languages:</b> Spanish (Native), English (Advanced), Italian (Fluent), French (Basic), German (Basic)</p>
 
 </body>

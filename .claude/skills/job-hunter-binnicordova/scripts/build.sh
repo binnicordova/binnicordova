@@ -3,6 +3,8 @@
 #
 #   build.sh <slug>
 #     resume/resume_<slug>.html  ->  resume/Binni_Cordova_Resume_<slug>.pdf
+#   build.sh --cover <slug>
+#     resume/cover_<slug>.html   ->  resume/Binni_Cordova_CoverLetter_<slug>.pdf
 #
 # Self-contained on purpose: it does not depend on resume/build.sh, which only
 # knows the public resume. Chrome renders (same engine as the site's checks), and
@@ -14,14 +16,21 @@
 # nothing is written to the output path.
 set -euo pipefail
 
-SLUG="${1:?usage: build.sh <slug>   (company name, lowercase, no spaces)}"
+COVER=""
+if [ "${1:-}" = "--cover" ]; then COVER=1; shift; fi
+SLUG="${1:?usage: build.sh [--cover] <slug>   (company name, lowercase, no spaces)}"
 # The skill lives in <repo>/.claude/skills/job-hunter-binnicordova, so the repo root is four levels up from
 # scripts/. pwd -P resolves symlinks, so this also works when called through a linked path.
 # TAILOR_RESUME_ROOT overrides it (for a checkout somewhere unusual).
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
 ROOT="${TAILOR_RESUME_ROOT:-$(cd "$HERE/../../../.." && pwd -P)}"
-SRC="$ROOT/resume/resume_$SLUG.html"
-OUT="$ROOT/resume/Binni_Cordova_Resume_$SLUG.pdf"
+if [ -n "$COVER" ]; then
+  SRC="$ROOT/resume/cover_$SLUG.html"
+  OUT="$ROOT/resume/Binni_Cordova_CoverLetter_$SLUG.pdf"
+else
+  SRC="$ROOT/resume/resume_$SLUG.html"
+  OUT="$ROOT/resume/Binni_Cordova_Resume_$SLUG.pdf"
+fi
 KEYWORDS="$ROOT/resume/keywords_$SLUG.txt"
 BASE="$ROOT/public/Binni_Cordova_Resume.pdf"
 CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
@@ -40,6 +49,7 @@ trap 'rm -rf "$TMP"' EXIT
 [ -s "$TMP/resume.pdf" ] || { echo "Chrome produced no PDF" >&2; exit 1; }
 
 ARGS=(--base "$BASE")
+[ -n "$COVER" ] && ARGS+=(--cover)
 [ -f "$KEYWORDS" ] && ARGS+=(--keywords "$KEYWORDS")
 if ! python3 "$HERE/audit.py" "$TMP/resume.pdf" "${ARGS[@]}"; then
   echo "refusing to ship $SLUG: fix the FAIL lines above and rebuild" >&2
