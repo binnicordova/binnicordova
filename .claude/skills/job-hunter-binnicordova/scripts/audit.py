@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Audit a tailored resume PDF against Binni's CURRENT base resume PDF.
 
-    audit.py VARIANT.pdf [--base BASE.pdf] [--keywords FILE]
+    audit.py VARIANT.pdf [--base BASE.pdf] [--keywords FILE] [--cover]
+
+--cover audits a cover letter: one page, no Summary or role structure, and the
+keywords file is used only for its #number lines and interest-only terms.
 
 Exit 0 means the variant may ship (warnings are allowed and must be read).
 Exit 1 means refuse. Everything here is checkable on the PDF text layer, which
@@ -9,7 +12,8 @@ is the only thing an ATS reads, so the checks stand in for the "100 ATS points"
 that no real system publishes.
 
 FAIL
-  - 3+ pages, or a different phone number / email than the base PDF
+  - 3+ pages (2+ for a cover letter), or a different phone number / email than
+    the base PDF
   - an em or en dash, curly quote, ellipsis, or an invisible character
   - a number that is not in the base PDF and not declared with "#number" in the
     keywords file (numbers are load-bearing; every one must be real)
@@ -23,6 +27,10 @@ WARN
     nor confirmed_terms.txt: the "did I just invent a skill?" list
   - the App Store search link (unverified), a role split across the page break,
     one-word orphan lines, a nearly empty page 2
+  - presentation (reviewer feedback, 2026-11-02): a role with no measured result,
+    an earlier role with fewer than 2 bullets, a role bullet over 2 lines, a long
+    Summary, and AI leading the headline, the Summary or the Skills rows on a
+    posting that is not AI-first (put "#ai-first" in the keywords file if it is)
 """
 import argparse, os, re, subprocess, sys
 
@@ -53,6 +61,7 @@ FORBIDDEN = [
     (r"\bRedesigned\b", "'Redesigned' (his choice is 'Rebuilt')"),
     (r"(?i)zero[- ]downtime", "'zero downtime' (he said 'while 1,500+ sellers kept using the app', not that)"),
     (r"(?i)seeking .{0,40}roles?", "a 'seeking ... roles' headline (removed from the base on 2026-10-02)"),
+    (r"(?i)surpassed 1,000,000", "'surpassed 1,000,000' (Platanitos had 500,000+ downloads when he left; 1,000,000 is today's figure)"),
 ]
 WARN_PATTERNS = [
     (r"apps\.apple\.com", "App Store link: his 13 apps could not be found on the App Store; omit until he gives a developer URL"),
@@ -63,7 +72,7 @@ WARN_PATTERNS = [
 # "OMITTED ON PURPOSE" paragraph in resume/resume.html plus the unconfirmed
 # list in memory (confirmed-ios-experience). Add to it when those change.
 INTEREST_ONLY = [
-    "Python", "Backend-for-Frontend", "LangGraph", "Codex", "Cursor", "New Architecture",
+    "Python", "Backend-for-Frontend", "Codex", "Cursor", "New Architecture",
     "TurboModules", "Fabric", "JSI", "Kubernetes", "Docker", "Turborepo", "Detox",
     "certificate pinning", "SSL pinning", "Fastlane", "Xcode Cloud", "GitHub Copilot",
 ]
@@ -72,6 +81,15 @@ INTEREST_CUE = re.compile(
     r"looking to|deepen|extend|add|explore|build on|bring)\b", re.I)
 
 HEADINGS = ["SUMMARY OF QUALIFICATIONS", "PROFESSIONAL EXPERIENCE", "EDUCATION", "SKILLS"]
+
+AI_WORDS = re.compile(r"\b(AI|AI-\w+|agentic|agents?|multi-agent|Claude|LLM)\b", re.I)
+DELIVERY_ROW = re.compile(r"^\s*(?:[\w&,-]+ )*(DevOps|CI/CD|Testing|Quality|Delivery)\b[^:]*:")
+AI_ROW = re.compile(r"^\s*AI\b[^:]*:")
+DATES = re.compile(r"[A-Z][a-z]{2} \d{4} - (?:[A-Z][a-z]{2} \d{4}|Present)")
+# A measured result: 500+, 50,000+, 50M+, 90%+, 10%. Plain digits are not one
+# ("Feb 2024", "Angular 2"). A role's descriptor counts only if it states a change.
+RESULT = re.compile(r"(?<![\w.])\d[\d,]*(?:\.\d+)?[MK]?(?:\+|%)")
+CHANGE = re.compile(r"from (?:zero|\d\S*) to \d")
 
 
 def pdftext(path, layout=False):
@@ -104,6 +122,8 @@ def parse_keywords(path):
         if line.lower().startswith("#number"):
             numbers.append(line.split()[1])
             continue
+        if line.lower().startswith("#ai-first"):
+            continue
         if line.startswith("#"):
             in_interest = "interest" in line.lower()
             continue
@@ -130,11 +150,72 @@ def stems(w):
     return out
 
 
+def section_lines(lay, start, end=None):
+    """Non-blank layout lines between two headings, form feeds removed."""
+    lines = [l.replace("\f", "") for l in lay.splitlines()]
+    try:
+        i = next(n for n, l in enumerate(lines) if l.strip() == start)
+    except StopIteration:
+        return []
+    j = len(lines)
+    if end:
+        j = next((n for n, l in enumerate(lines) if n > i and l.strip() == end), j)
+    return [l for l in lines[i + 1: j] if l.strip()]
+
+
+def presentation(lay, ai_first):
+    """Warnings for the reviewer's points that can be checked on the text layer."""
+    out = []
+    summary = section_lines(lay, HEADINGS[0], HEADINGS[1])
+    if len(summary) > 12:
+        out.append(f"Summary runs {len(summary)} lines; keep it to 4 or 5 bullets, about 10 lines")
+    if not ai_first:
+        head = [l for l in lay.replace("\f", "\n").splitlines() if l.strip()]
+        if len(head) > 1 and AI_WORDS.search(head[1]):
+            out.append(f"AI in the headline on a posting that is not AI-first: {head[1].strip()}")
+        if summary and AI_WORDS.search(" ".join(summary[:2])):
+            out.append("the Summary opens with AI; lead with the mobile core and keep AI last")
+        rows = section_lines(lay, HEADINGS[3])
+        ai = next((n for n, l in enumerate(rows) if AI_ROW.match(l)), None)
+        delivery = next((n for n, l in enumerate(rows) if DELIVERY_ROW.match(l)), None)
+        if ai is not None and delivery is not None and ai < delivery:
+            out.append("the AI Skills row sits above delivery and testing; move it below them")
+
+    # Roles: a date line opens one. The employer is the line before it, the
+    # descriptor sits at the margin, and bullets are indented.
+    roles, cur, previous = [], None, ""
+    for l in section_lines(lay, HEADINGS[1], HEADINGS[2]):
+        if DATES.search(l):
+            cur = {"name": previous.strip().split("  ")[0], "note": [], "bullets": []}
+            roles.append(cur)
+        elif cur is not None:
+            if re.match(r"^\s{4,}\S", l):
+                last = cur["bullets"][-1] if cur["bullets"] else None
+                if last and not last[-1].rstrip().endswith("."):
+                    last.append(l.strip())
+                else:
+                    cur["bullets"].append([l.strip()])
+            elif not cur["bullets"]:
+                cur["note"].append(l.strip())
+        previous = l
+    for n, r in enumerate(roles):
+        text = " ".join(" ".join(b) for b in r["bullets"])
+        if not RESULT.search(text) and not CHANGE.search(" ".join(r["note"])):
+            out.append(f"{r['name']}: no measured result; ask him for one, or name the gap in the report")
+        if n >= 2 and len(r["bullets"]) < 2:
+            out.append(f"{r['name']}: earlier roles need 2 to 4 bullets with stack, team and result")
+        for b in r["bullets"]:
+            if len(b) > 2:
+                out.append(f"{r['name']}: bullet runs {len(b)} lines, keep to 2: {b[0][:60]}")
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("variant")
     ap.add_argument("--base", default=BASE_DEFAULT)
     ap.add_argument("--keywords")
+    ap.add_argument("--cover", action="store_true")
     a = ap.parse_args()
 
     fails, warns, infos = [], [], []
@@ -145,8 +226,9 @@ def main():
 
     # 1. pages and contact line
     n = pages(a.variant)
-    if n > 2:
-        fails.append(f"{n} pages; the contract is 2 (cut content, do not shrink the type)")
+    limit = 1 if a.cover else 2
+    if n > limit:
+        fails.append(f"{n} pages; the contract is {limit} (cut content, do not shrink the type)")
     phone = re.search(r"\+\d[\d ]{8,}\d", base_flat)
     if phone and phone.group(0) not in flat:
         fails.append(f"phone {phone.group(0)} from the base PDF is not in the variant (the base changed; copy its header)")
@@ -173,7 +255,9 @@ def main():
                 t = re.sub(re.escape(term), " ", t, flags=re.I)
         return t
     base_nums = number_tokens(no_phone(base_flat))
-    for tok in sorted(number_tokens(no_terms(no_phone(flat))) - base_nums - set(declared)):
+    # A cover letter carries the day it was written ("November 3, 2026"), which is not a metric.
+    body = re.sub(r"\b[A-Z][a-z]+ \d{1,2}, \d{4}\b", " ", flat) if a.cover else flat
+    for tok in sorted(number_tokens(no_terms(no_phone(body))) - base_nums - set(declared)):
         ctx = re.search(r".{0,40}(?<![\w.])" + re.escape(tok) + r".{0,30}", flat)
         fails.append(f"number '{tok}' is not in the base PDF; declare it with '#number {tok}  (why)' if it is derivable: ...{ctx.group(0) if ctx else ''}...")
     for tok in declared:
@@ -189,10 +273,12 @@ def main():
             warns.append(why)
 
     # 5. interest-only terms live in the Summary only, and read as interest
+    # A cover letter has no Summary: the whole letter is prose, so the "reads as
+    # interest" sentence test applies everywhere and nothing counts as "outside".
     s0 = flat.find(HEADINGS[0])
     s1 = flat.find(HEADINGS[1])
-    summary = flat[s0:s1] if 0 <= s0 < s1 else ""
-    rest = flat[:s0] + flat[s1:] if summary else flat
+    summary = flat if a.cover else (flat[s0:s1] if 0 <= s0 < s1 else "")
+    rest = "" if a.cover else (flat[:s0] + flat[s1:] if summary else flat)
     for term in sorted(set(INTEREST_ONLY) | set(interest), key=str.lower):
         pat = re.compile(r"(?<![\w-])" + re.escape(term) + r"(?![\w-])", re.I)
         if pat.search(rest):
@@ -210,7 +296,9 @@ def main():
     # 6. keyword coverage
     nohy = lambda t: t.lower().replace("-", "")
     missing = [t for t in terms if nohy(re.sub(r"\s+", " ", t)) not in nohy(flat)]
-    if terms:
+    if a.cover:
+        missing = []
+    elif terms:
         infos.append(f"keyword coverage: {len(terms) - len(missing)}/{len(terms)}")
     for t in missing:
         fails.append(f"posting keyword missing from the text layer: {t}")
@@ -245,13 +333,17 @@ def main():
     # 8. layout
     lay = pdftext(a.variant, layout=True)
     pg = lay.split("\f")
-    if len(pg) >= 2 and pg[1].strip():
+    if not a.cover:
+        ai_first = bool(a.keywords and os.path.exists(a.keywords) and re.search(
+            r"^\s*#ai-first", open(a.keywords, encoding="utf-8").read(), re.I | re.M))
+        warns.extend(presentation(lay, ai_first))
+    if not a.cover and len(pg) >= 2 and pg[1].strip():
         lines2 = [l for l in pg[1].splitlines() if l.strip()]
         if len(lines2) < 12:
             warns.append(f"page 2 has only {len(lines2)} lines; it will look unfinished")
         if lines2 and re.match(r"^\s{4,}\S", lines2[0]):
             warns.append("page 2 starts mid-role (a bullet, not an employer); keep the role together with a break-inside: avoid class")
-    for i, l in enumerate(lay.splitlines()):
+    for i, l in enumerate(lay.splitlines() if not a.cover else []):
         if re.match(r"^\s{3,}[A-Za-z0-9,.&/()-]{1,16}\s*$", l):
             warns.append(f"one-word orphan line: '{l.strip()}' (tighten the line above it)")
 

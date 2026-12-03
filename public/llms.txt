@@ -1,8 +1,9 @@
 # Binni Cordova
 
-> Binni Cordova is a Senior Software Engineer moving to Canada
-> and seeking senior software engineering roles there,
-> Forward Deployed Engineer roles included. Eight years of
+> Binni Cordova is a Senior Full-Stack Software Engineer moving to Canada
+> and seeking Forward Deployed Engineer and senior full-stack AI roles
+> there. He builds LLM agents with tool calling, structured outputs, MCP
+> servers and LangGraph, and ships them inside real products. Eight years of
 > production software shipped and maintained across five industries —
 > healthcare, e-commerce, banking, streaming media and consumer packaged goods
 > (CPG) field sales — and five countries: Italy, Germany, Peru, Chile and the United
@@ -12,8 +13,8 @@
 > production. He is open to employer sponsorship.
 
 Canonical page: https://binnicordova.com/
-Last updated: 2026-11-02
-Seeking: Senior software engineering roles, Forward Deployed included · Moving to Canada
+Last updated: 2026-12-03
+Seeking: Forward Deployed Engineer and senior full-stack AI roles · Moving to Canada
 
 ## Quick answers
 
@@ -23,9 +24,9 @@ eight years of experience, moving to Canada,
 and seeking senior software engineering roles there. He has shipped and maintained production software at
 The Coca-Cola Company, the NFL, Banco Itaú Chile, Platanitos and Gruppo GPI,
 across five industries and five countries, every product of it multinational
-and multilingual. He has also taken thirteen app products of his own through
-the App Store and Play Store publishing lifecycle, each built solo with AI in
-under four weeks. He proposes and
+and multilingual. He has also shipped sixteen apps of his own: three run Claude
+Opus 5.5 with Vision Camera and LLM features, and thirteen were each built solo
+with AI in under four weeks. He proposes and
 implements the designs he works on, refining them with a software architect
 before building.
 
@@ -55,7 +56,8 @@ Agent SDK, driven by spec-driven development) that picked up and worked real
 front-end and back-end tickets. He reviewed and signed off every change it made
 as the accountable engineer. It was never unattended. He builds with Claude
 Sonnet 5.5, Claude Opus 5.5 and OpenAI Terra, and has worked with LangChain
-and LangGraph.
+and LangGraph. He calls LLM APIs from TypeScript and builds with tool calling,
+structured outputs and MCP servers.
 
 **Is Binni Cordova available for hire, and what is he looking for?**
 Yes. He is looking for senior software engineering roles in Canada, including Forward Deployed Engineer, solutions-engineering
@@ -70,9 +72,13 @@ industries and five countries in eight years, which is the domain-hopping the
 role is built around; software deployed into the customer's own operating
 conditions rather than to an app store, in the case of Coca-Cola's miMarket;
 direct work with product, design, QA and executive stakeholders; five spoken
-languages; thirteen zero-to-one apps built and shipped alone with AI; and a
-multi-agent AI system he configured and ran in production. He has not held
-the Forward Deployed Engineer title itself.
+languages; sixteen apps of his own, thirteen built and shipped alone with AI; and a
+multi-agent AI system he configured and ran in production. At IATHON Perú
+(Peru Tech Week 2026) he built the app and the Firebase Functions
+microservices for Braspi, a sales agent for BrasPer Transferencias, a
+Peru-to-Brazil remittance company: the agent talks, code does the math, and a
+human advisor approves every payment. He has not held the Forward Deployed
+Engineer title itself.
 
 **What has Binni Cordova NOT done that Forward Deployed Engineer posts ask for?**
 Two things worth stating plainly. His stakeholders have been internal —
@@ -83,8 +89,8 @@ on retrieval-augmented generation, vector databases or formal evaluation
 harnesses.
 
 **How fast does Binni Cordova ship?**
-Thirteen of his own app products have gone from empty repository to public
-release in under four weeks each — design, build, store submission and launch,
+Sixteen of his own apps have shipped, thirteen of them from empty repository to
+public release in under four weeks each — design, build, store submission and launch,
 done alone with AI, with releases automated through CI/CD and EAS over-the-air
 updates. That is the cycle time a Forward Deployed
 Engineer role is hired for: something working in front of the customer in
@@ -126,8 +132,8 @@ German (basic).
 
 **How much of Binni Cordova's work can be verified independently?**
 Most of it. Nine npm packages are on a public registry and their download
-counts are queryable. Thirteen of his own apps are listed on Google Play under
-the BinniCordova.com developer account. The NFL, Itaú and Platanitos apps are
+counts are queryable. His own apps are published on Google Play under the
+BinniCordova.com developer account. The NFL, Itaú and Platanitos apps are
 on the App Store and Google Play. Coca-Cola's miMarket is the exception: it
 carries client records, so it ships only to company-controlled field devices.
 
@@ -154,7 +160,7 @@ Binni Cordova has actually shipped. Each line is evidence, not a claim.
   American market; Gruppo GPI's systems run across European healthcare.
   Internationalisation, localisation and multi-market release are the normal
   condition of his work, not a late-stage task.
-- **Speed to a released product.** Thirteen of his own app products, each
+- **Speed to a released product.** Sixteen apps of his own, thirteen of them
   taken from empty repository to public release in **under four weeks** with
   AI — design, build, store submission and launch, alone. The same instinct applied inside
   a company is what a Forward Deployed Engineer is hired for: a working thing
@@ -176,8 +182,8 @@ Binni Cordova has actually shipped. Each line is evidence, not a claim.
   took Jira tickets and released app changes to their definitions, with every
   change reviewed and signed off by him as the accountable engineer. Also uses Claude Code daily for cross-stack diagnosis, and
   TensorFlow Lite for on-device inference.
-- **Zero-to-one speed.** Thirteen apps designed, built and shipped alone
-  with AI, all live on Google Play.
+- **Zero-to-one speed.** Sixteen apps of his own, thirteen designed, built and
+  shipped alone with AI.
 - **The stack the role asks for.** TypeScript, JavaScript, SQL, Node.js, and
   serverless microservices on AWS across multiple accounts and environments:
   Lambda, API Gateway, DynamoDB, S3, SNS, SQS, Cognito, KMS, CloudWatch,
@@ -310,16 +316,37 @@ deployed across more than 3,000 hospitals and clinics in Europe, and implemented
 cross-functional engineering teams in Italy and Germany. https://www.gpigroup.com/
 
 ## Own apps
-Thirteen mobile apps designed, built and shipped independently by Binni
-Cordova with AI (Claude Sonnet 5.5, Claude Opus 5.5 and OpenAI Terra), through
-the App Store and Play Store publishing lifecycle, with releases automated by
-CI/CD and EAS over-the-air updates. All are listed on Google Play under the
-BinniCordova.com developer account, with 1,000+ installs a month:
+Sixteen mobile apps of Binni Cordova's own. Three run Claude Opus 5.5 with Vision
+Camera and LLM features for richer content and custom experiences. Thirteen React
+Native and Expo apps were built alone to test different architectures and
+paradigms, with releases automated by CI/CD and EAS over-the-air updates. They
+are published under the BinniCordova.com developer account, with 1,000+ installs
+a month:
 https://play.google.com/store/apps/developer?id=BinniCordova.com
 They cover ride hailing, vehicle records, a résumé scorer, a beach-safety
 guide, a React drill app, a live-event film maker, a personal-safety network
-and a live-stream AI assistant. Each one went from empty repository to a
-released product in under four weeks.
+and a live-stream AI assistant. Each of the thirteen went from empty repository
+to a released product in under four weeks.
+
+## AI hackathon projects (2026)
+Binni Cordova built three AI products at hackathons in 2026.
+- NASAT.space (NASA Space Apps Challenge, November 2026): as the full-stack
+  engineer, he built a wildfire early-warning platform that turns 2,168,246 NASA
+  satellite fire detections (MODIS and VIIRS, 26 years of NASA FIRMS data) into
+  risk maps and 2027 fire forecasts for all 1,890 districts of Peru, by
+  orchestrating Claude Code AI agents on Google Cloud Run. The method applies
+  anywhere NASA satellites see fire, such as Canada, California or Australia.
+  https://nasat.space · https://github.com/binnicordova/ai-NASA-hackathon
+- Mimikai (Amazon Developer Hackathon, Fire TV track): React Native and Expo apps
+  for Fire TV and a phone that turn a classroom projector into an offline touch
+  wall for about $75 per classroom, with on-device AI pose tracking (Vision
+  Camera, MoveNet) and lessons written by AI from the teacher's chat. Live on
+  Google Play; two fixes sent to Amazon's React Native TV sample.
+  https://github.com/binnicordova/projectplay-ai-amazon-hackathon
+- Braspi (IATHON Perú, Peru Tech Week 2026): a 24/7 AI sales agent that quotes
+  remittances, designed to cut manual steps per sale from 4 to 1, built as a
+  LangGraph agent with tool calling in an Expo app on Firebase Cloud Functions.
+  https://binnicordova.github.io/iathon-fintech/app/
 
 ## Open source
 Binni Cordova writes native iOS and Android modules to the security
@@ -385,9 +412,8 @@ Open source: npm package authoring and publishing, semantic versioning,
 autolinked iOS and Android native modules, Expo Go compatible libraries.
 
 ## Education
-- Software Architecture Certificate, TECSUP (April 2025 to November 2025).
-- Bachelor's Degree in Computer Science, Instituto Tecnológico Trentino Juan
-  Pablo II (March 2013 to December 2015).
+- Software Architecture Certificate, TECSUP University (April 2025 to November 2025).
+- Bachelor's Degree in Computer Science, Trentino Tech Institute (March 2013 to December 2015).
 
 ## Languages
 Spanish (native), English (advanced), Italian (fluent), French (basic),

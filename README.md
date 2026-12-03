@@ -37,7 +37,7 @@
 - **From zero to scale.** Helped take Itaú's ITU app from zero to 50,000+ downloads (100,000+ today) and Platanitos from zero to 500,000+ (1M+ today), and took Coca-Cola's offline ordering from zero to 500+ orders a month.
 - **Built for scale, and for the field.** 1,350,000+ orders a month for 1,500+ sellers on connections that drop; millions of NFL+ viewers on mobile, web and smart TVs; secure banking workflows for 100,000+ users.
 - **I propose, then implement.** I bring designs for serverless AWS services and offline-first mobile clients, refine them with a software architect, and build them alongside product, design, QA and executives. I review code, own App Store and Google Play releases, and have mentored engineers at Itaú and Platanitos, where I led a team of three.
-- **I ship on my own, and with AI.** 13 self-published apps taken through the App Store and Play Store publishing lifecycle, each built solo with AI in under 4 weeks, with releases automated through CI/CD and EAS over-the-air updates; 9 open-source npm packages; and a supervised multi-agent system (Claude Agent SDK) that automated support tasks at Coca-Cola and took Jira tickets to release.
+- **I ship on my own, and with AI.** 16 self-published apps: 3 run Claude Opus 5.5 with Vision Camera and LLM features, and 13 were each built solo with AI in under 4 weeks to test different architectures and paradigms, with releases automated through CI/CD and EAS over-the-air updates; 9 open-source npm packages; and a supervised multi-agent system (Claude Agent SDK) that automated support tasks at Coca-Cola and took Jira tickets to release.
 
 ---
 
@@ -110,11 +110,19 @@ All MIT, **1,600+ downloads in the last 30 days** across nine packages — [all 
 
 ---
 
-### Thirteen apps of my own
+### Sixteen apps of my own
 
-Designed, built and shipped on my own — each built with AI, from empty repository to a released product in **under four weeks**, through the full App Store and Play Store publishing lifecycle, with CI/CD and EAS over-the-air updates automating every release: ride hailing, vehicle records, a résumé scorer, a beach-safety guide, a React drill app, a live-event film maker, a personal-safety network, a live-stream AI assistant.
+3 run Claude Opus 5.5 with Vision Camera and LLM features for richer content and custom experiences. 13 were designed, built and shipped on my own to test different architectures and paradigms, each with AI, from empty repository to a released product in **under four weeks**, with CI/CD and EAS over-the-air updates automating every release: ride hailing, vehicle records, a résumé scorer, a beach-safety guide, a React drill app, a live-event film maker, a personal-safety network, a live-stream AI assistant.
 
-They are live on Google Play under **BinniCordova.com**, with 1,000+ installs a month — [see the full list](https://play.google.com/store/apps/developer?id=BinniCordova.com). They also fly past in the last act of [binnicordova.com](https://binnicordova.com).
+They are published on Google Play under **BinniCordova.com**, with 1,000+ installs a month — [see the full list](https://play.google.com/store/apps/developer?id=BinniCordova.com). They also fly past in the last act of [binnicordova.com](https://binnicordova.com).
+
+---
+
+### AI hackathon projects (2026)
+
+- **[NASAT.space](https://nasat.space)** (NASA Space Apps Challenge): a wildfire early-warning platform that turns **2,168,246** NASA satellite fire detections into risk maps and 2027 forecasts for all **1,890** districts of Peru. I built it as the full-stack engineer, orchestrating Claude Code AI agents on Google Cloud Run. [Code](https://github.com/binnicordova/ai-NASA-hackathon)
+- **[Mimikai](https://github.com/binnicordova/projectplay-ai-amazon-hackathon)** (Amazon Developer Hackathon, Fire TV track): Expo apps for Fire TV and a phone that turn a classroom projector into an offline touch wall for about **$75**, with on-device AI pose tracking and AI-written lessons. Live on Google Play.
+- **[Braspi](https://binnicordova.github.io/iathon-fintech/app/)** (IATHON Perú, Peru Tech Week): a 24/7 AI sales agent that quotes remittances, built with LangGraph and Firebase Cloud Functions. [Code](https://github.com/binnicordova/BRASPER-IATHON)
 
 ---
 
@@ -145,8 +153,8 @@ The work already looks like it. miMarket is not an app-store product: it carries
 
 ### Education and languages
 
-- **Software Architecture Certificate** — TECSUP, Apr 2025 – Nov 2025
-- **Bachelor's Degree in Computer Science** — Instituto Tecnológico Trentino Juan Pablo II, Mar 2013 – Dec 2015
+- **Software Architecture Certificate** — TECSUP University, Apr 2025 – Nov 2025
+- **Bachelor's Degree in Computer Science** — Trentino Tech Institute, Mar 2013 – Dec 2015
 
 🇪🇸 Spanish **native** · 🇬🇧 English **advanced** · 🇮🇹 Italian **fluent** · 🇫🇷 French **basic** · 🇩🇪 German **basic**
 

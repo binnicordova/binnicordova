@@ -16,8 +16,9 @@ person who validates his designs, "design reviews". The phrase "architecture rev
 posting keyword gate truly needs it, as "bring designs to architecture reviews".
 
 "Rebuilt", not "Redesigned". The offline-first rebuild ran "while 1,500+ sellers kept using the
-app"; never "zero downtime". "Mentor engineers" is in the base PDF but he has not confirmed it, so
-keep it low in the list and do not expand it into "lead" or "manage".
+app"; never "zero downtime". Mentoring is confirmed for Itaú and Platanitos only, and leading a
+team for Platanitos only. Do not extend either to Coca-Cola or NFL+, and do not expand mentoring
+into "manage".
 
 ## Interest-only terms
 
@@ -30,7 +31,7 @@ For a skill the posting asks for and he lacks:
 - Group related items in one sentence ("Docker, Kubernetes, and Terraform") when they belong
   together.
 
-Always interest-only if the posting asks: Python, Backend-for-Frontend, LangGraph, Codex, Cursor,
+Always interest-only if the posting asks: Python, Backend-for-Frontend, Codex, Cursor,
 React Native New Architecture (JSI, TurboModules, Fabric), Kubernetes, Docker, Turborepo, Detox,
 SSL/certificate pinning, Fastlane, Xcode Cloud, GitHub Copilot. Anything else that is not in the
 PDF or confirmed (NestJS, Azure, PostgreSQL, PHP, Kafka, Terraform ...) follows the same rule.
@@ -45,15 +46,21 @@ for their Azure counterparts. Datadog and CloudWatch for other observability too
 
 ## Numbers
 
-Every number is already in the PDF. Copy it exactly (1,350,000+ orders, 1,500+ sellers, 100,000+
-users, 90%+ coverage, 13 apps, 90 days, 1,000,000+ downloads). A derived figure (for example
-"7+ years of React Native", counted from Mar 2019) needs a `#number` line in the keywords file and
-a sentence in the report. Do not round up, and do not invent a new metric.
+Every number is in the PDF or the results ledger below. Copy it exactly (1,350,000+ orders, 1,500+
+sellers, 100,000+ users, 90%+ coverage, 13 apps). A derived figure (for example "7+ years of React
+Native", counted from Mar 2019) needs a `#number` line in the keywords file and a sentence in the
+report. Do not round up, and do not invent a new metric.
+
+Say whose number it is. A figure can belong to him, to his team, or to the product today, and each
+is worded differently: "zero to 500,000+ downloads by Dec 2021 (1,000,000 today)" is honest and also
+shows the work lasted. "Surpassed 1,000,000 downloads" read as his result and was wrong.
 
 ## Own apps and the App Store
 
-None of the 13 apps could be found on the App Store (memory: app-store-presence-unverified). Say
-"13 apps on Google Play". Omit the App Store link and any claim of releasing his own apps to the
+He has 16 apps (2026-11-06; the base PDF still says 13): 3 run Claude Opus 5.5 with Vision Camera and
+LLM features, and 13 React Native and Expo apps were built alone to test different architectures and
+paradigms. Which store carries the 3 is not confirmed. None of the 13 could be found on the App Store
+(memory: app-store-presence-unverified). Omit the App Store link and any claim of releasing his own apps to the
 App Store until he supplies a developer URL. Releases at employers (TestFlight, App Store Connect
 on the Itau app) are confirmed skills and may be stated.
 
@@ -79,22 +86,41 @@ and Firebase, New Relic, CodePush, on-device AI, WebSockets, Redux/Recoil lists,
 packages, Italian and German. Keep React Native, Expo, TypeScript and AWS prominent whenever the
 posting is anywhere near them. Never cut an employer to save space; trim its bullets.
 
-## Presentation rules from reviewer feedback (2026-11-02)
+## Presentation rules
 
-A career coach reviewed the Abby Care variant and asked for clearer achievements, individual
-contribution with measurable impact, plainer senior ownership, AI framed as a complement, and
-more detail on earlier roles. What holds up, applied to every variant:
-- Lead each role with its strongest result, then the work that produced it. A result bullet says
-  what changed and by how much, using only confirmed numbers (memory
-  confirmed-leadership-and-impact: Coca-Cola offline orders from zero to 500+ a month after the
-  Sep 2026 release, 10% of sellers on it).
-- State ownership as things he did: proposed designs refined with a software architect, code
-  reviewer at Coca-Cola, owned App Store and Google Play releases at Itau and Platanitos, mentored
-  engineers at Itau and Platanitos, led a team of three developers at Platanitos. Still never
-  Architect, Tech Lead or "led architecture".
-- AI goes after the mobile core: not in the headline unless the posting is AI-first, one Summary
-  bullet framed as "uses AI to ship mobile work faster", the AI skills row below the delivery rows.
-- Earlier roles get 2 to 4 bullets with stack and team context (Platanitos team of three and
-  store releases; GPI Group's NGH on a JavaScript web front end over SQL databases), not just
-  a one-line duty.
-- Where a reviewer asks for metrics he does not have (NFL+ startup time), ask him; do not invent.
+From a career coach's review of the Abby Care variant (2026-11-02). They apply to every variant.
+
+**Bullets.** Verb, what he did, how, what changed. "Took offline ordering from zero to 500+ orders a
+month after the September 2026 production release, with 10% of sellers on the new app" beats
+"Responsible for the offline module". Context about the product belongs in the italic descriptor;
+bullets hold what he did about it.
+
+**Ownership, not titles.** Things he did: proposed designs refined with a software architect, code
+reviewer at Coca-Cola, owned store releases and mentored at Itaú and Platanitos, led three
+developers at Platanitos. A reviewer asking for "technical leadership" or "architecture decisions"
+gets exactly this and no more: a reference check is worth more than a stronger verb.
+
+**AI complements the mobile core.** Frame it as what makes the mobile work faster, with its real
+result (support tasks automated, Jira tickets taken to released changes under his sign-off). Keep the
+Coca-Cola AI work in that role's bullets when the posting values it, but below the offline rebuild.
+
+**Earlier roles.** Name the stack, the team and the result. Where a role has no number, ask him;
+do not invent one, and say so in the report if the answer is that none exists.
+
+## Results ledger
+
+Confirmed by him on 2026-11-02 (memory: confirmed-leadership-and-impact). Use this wording. If the
+PDF and this table differ, ask him which is current.
+
+| Role | Say | Never say |
+|---|---|---|
+| Coca-Cola | Offline orders from zero to 500+ a month after the Sep 2026 release, 10% of sellers on the new app. Claude AI support agents took over the team's support responsibility, moving its effort to development. Agents took Jira tickets with clear definitions or fixes and released the code. Whether each release was signed off is unsettled: the base resume says signed off, he said on 2026-11-06 "automatically without supervision", so leave it out of variants until he settles it. | 1,350,000+ orders as the result of his rebuild (that is the platform's volume). "All" support tasks, unless he can name them. People leadership. |
+| NFL+ | Native Android module adding the NFL+ catalog to the Fire TV home screen. Stabilized the video player. Recoil to Jotai. The NFL app grew from 50M+ to 100M+ downloads "during his time". | That he grew the app. A startup or memory percentage: he has none. |
+| Itaú | Joined at the start and helped build the ITU app: zero to 50,000+ downloads by Feb 2024 (100,000+ today). Owned store releases, mentored new engineers. The descriptor's 100,000+ users is the app today. | That he built it alone, or took it to 100,000+. |
+| Platanitos | Led a team of three through the migration. Zero to 500,000+ downloads by Dec 2021 (1,000,000 today). Owned store releases, mentored the team. | "Surpassed 1,000,000 downloads" as his result. |
+| GPI Group | The employer is GPI Group (Gruppo GPI); NGH is its product. 500+ forms for patients' hospital records used by doctors, in a system that started with none, with Angular 2, Bootstrap, and SQL. | NGH as the company. |
+
+Also confirmed (2026-11-06, no employer named, so Summary and Skills only): LangGraph, LangChain, and LLM APIs (Claude, DeepSeek) called from TypeScript in a shipped product. Python for AI work was not confirmed.
+
+Still open: the "3,000+ hospitals and clinics" figure. A GPI page says NGH, Patidok and WebHospital
+are installed in 150+ facilities in Europe, so confirm it with him before leaning on it.

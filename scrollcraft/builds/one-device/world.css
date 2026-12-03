@@ -832,6 +832,27 @@ h2 {
   filter: brightness(0) invert(1) drop-shadow(0 0 7px rgba(238,165,186,0.85));
 }
 
+/* ------------------------------------------- the AI hackathon projects */
+
+.hacks__title {
+  margin: 1.1rem 0 0;
+  font-size: 0.78rem; font-weight: 500; letter-spacing: 0.02em;
+  color: #d79aa8;
+}
+.hacks {
+  margin: 0.45rem 0 0; padding: 0; list-style: none;
+  display: grid; gap: 0.25rem;
+  font-size: 0.8rem; line-height: 1.4; color: #91919a;
+}
+.hacks a {
+  color: var(--sc-ink); font-weight: 500; text-decoration: none;
+  border-bottom: 1px solid #4a4a52;
+}
+.hacks a:hover { border-bottom-color: var(--sc-ink-soft); }
+.hacks__event { margin-left: 0.4rem; color: var(--sc-ink-soft); }
+.hacks__event::before { content: "· "; }
+.hacks__event::after { content: ": "; }
+
 
 
 /* --------------------------------------------------------- named chips
@@ -1085,6 +1106,13 @@ h2 {
   .tools li:last-child { grid-column: 1 / -1; }
   .c--agents .kicker { display: none; }
   .c--agents .card__note { display: none; }
+  /* The hackathons stay on a phone, as three linked names on one line. */
+  .hacks__title { margin-top: 0.7rem; font-size: 0.72rem; }
+  .hacks {
+    margin-top: 0.3rem; font-size: 0.78rem;
+    display: flex; flex-wrap: wrap; gap: 0.3rem 0.9rem;
+  }
+  .hacks__event, .hacks__line { display: none; }
   /* Named chips are four times the width of a bare mark. On a phone the hero
      shows three and the close shows eight, which is what fits above the copy
      band without pushing the CTA off the screen. */

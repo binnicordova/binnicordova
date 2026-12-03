@@ -61,3 +61,44 @@ Fire OS
 catalog
 NFL
 reusable
+# Plain words the old system dictionary lacks, seen in cover letters.
+automate
+earlier
+# Confirmed 2026-11-06 (Globant via K2 run), no employer named: LangGraph, LangChain, LLM APIs from TypeScript.
+DeepSeek
+LangGraph
+LangChain
+GCP
+# In his own-app descriptions; the base PDF no longer names them after the OPEN SOURCE rewrite (2026-11-06).
+OpenAI
+Terra
+Reanimated
+React Native Reanimated
+Gesture Handler
+# Confirmed 2026-11-11 (Clariti / Full-Stack AI Engineer runs), no employer named: tool calling, structured outputs, MCP, computer vision models.
+tool calling
+structured outputs
+MCP
+Model Context Protocol
+computer vision
+object detection
+segmentation
+# Confirmed 2026-11-11 (LinkedIn MCP AI/robotics search), no employer named: Three.js, Redis, voice agents.
+Three.js
+3D
+Redis
+voice agents
+voice
+Mimikai
+NASAT.space
+Braspi
+IATHON
+NASA
+hackathon
+# Confirmed 2026-11-19 (Collabera IBM run): he calls BRASPER, the Braspi hackathon client, a remittance fintech.
+fintech
+BRASPER
+# Confirmed 2026-11-24 (Vaco / Atimi Android AI Lead run), no employer named: Jetpack Compose (2 years), Kotlin on Android (4+ years), TDD, DDD.
+Jetpack Compose
+TDD
+DDD
