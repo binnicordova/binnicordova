@@ -99,7 +99,7 @@ For each requirement put it in exactly one bucket:
 5. **Not claimed**: say nothing.
 
 This is also where the standing instruction applies: cut what the posting does not ask for and
-what is not React Native, Expo, TypeScript or AWS, unless the posting asks for it.
+what is not AI agents, TypeScript, React Native, Expo or AWS, unless the posting asks for it.
 
 Then look for the proof. A skill on a list is a claim; a result is evidence. For each claim that
 will carry weight, and any role with no measured result, you need:
@@ -131,22 +131,35 @@ or the section order: Summary, Experience, Education, open source, Skills. An in
 - **Senior ownership as things he did:** proposed designs, reviewed code, owned releases, mentored,
   led a team, only where confirmed for that employer. Never upgrade it into a title or "led
   architecture".
-- **Mobile core first, AI as the multiplier.** Unless the posting is AI-first, AI stays out of the
-  headline, is the last Summary bullet, and its Skills row sits below delivery and testing. If the
-  posting is AI-first, put `#ai-first` in the keywords file.
+- **Agents and delivery first (since 2026-12-07).** His objective is Forward Deployed Engineer and
+  AI full-stack roles, so the default is the base resume's order: AI agents in the headline, a
+  Summary that goes stack, results, agents in real systems, then people and clients, and the
+  AI & Agents Skills row first. Every AI line carries a shipped result, never a bare buzzword. For a
+  mobile-only posting (React Native or Expo with no AI ask), put `#mobile-first` in the keywords
+  file: AI leaves the headline, becomes the last Summary bullet, and its Skills row moves below
+  delivery and testing. `audit.py` checks the order only for `#mobile-first` variants.
+- **Client work, stated exactly.** FDE postings screen on customer-facing work. His one external
+  client is BrasPer (Braspi, IATHON Peru, 2026); every employer stakeholder was internal (product,
+  design, QA, executives). Never write consulting, pre-sales, or "customers" for employer work, and
+  name the gap in the report when a posting requires paid client engagements.
 - **Earlier roles earn their place.** 2 to 4 bullets with stack, team context and a result, not a
   one-line duty.
 
 Then the mechanics:
 - Header: copy the current one from `resume.html` (phone, email, links). Headline is "Senior
-  Software Engineer", optionally followed by a pipe and the posting's stack. Never a title he
-  has not held, never "Seeking ...".
-- Summary: 4 or 5 bullets, about 10 lines, using the posting's vocabulary where true. Usual order:
-  who he is and the stack, biggest results, ownership, the posting's domain, then AI and any
-  interest sentence. The posting's own order wins when it is clear.
+  Full-Stack Software Engineer" (his Coca-Cola title), then a pipe and the stack: "AI Agents,
+  TypeScript, React Native, AWS Serverless", reordered to the posting. Never "Forward Deployed
+  Engineer" or any title he has not held, never "Seeking ...".
+- Summary: 4 short bullets in first person ("I'm ...", "I take ...", "I put ..."), about 8 lines,
+  friendly and plain, using the posting's vocabulary where true. Usual order: who he is and the
+  stack, zero-to-scale results, agents in real systems, how he works with people and clients, then
+  any interest sentence. The posting's own order wins when it is clear. Concise beats complete.
 - Each role: reorder bullets by what the posting values, cut what it ignores, keep every
-  number exactly as the PDF states it. Bullets start with a verb (present tense for the current
-  role, past for prior), stay within two lines, no first person.
+  number exactly as the PDF states it. Bullets start with a verb (present tense for ongoing
+  work in the current role, past tense for finished results and prior roles), stay within two
+  lines, and drop the pronoun: the verb already reads as first person.
+- Coca-Cola is his current role (still ongoing, 2026-12-07): "Apr 2025 - Present". Sep 2026 is only
+  the offline release date, never an end date.
 - Skills rows in the posting's order, labelled with its words.
 - Own apps: he has 16 (2026-11-06): 3 run Claude Opus 5.5 with Vision Camera and LLM features, and 13
   React Native and Expo apps were built alone to test architectures and paradigms. Do not add an App
@@ -170,8 +183,9 @@ Then the mechanics:
 **Cover letter**, when a message or an application asks for one: write `resume/cover_<slug>.html`
 (one page, same serif and contact header as the resume, plain paragraphs, first person, every claim
 from the PDF or a confirmed note, interest-only terms worded as interest). Shape: an opening that
-ties his strongest matching work to the company's stated need; results with numbers; ownership; the
-domain; AI last, as a complement; a short close. It must not contradict the resume it goes with.
+ties his strongest matching work to the company's stated need; results with numbers; agents in real
+systems and the BrasPer client work for FDE and AI roles (AI last, as a complement, on `#mobile-first`
+ones); ownership; the domain; a short close. It must not contradict the resume it goes with.
 
 ## Step 6. Build and clear the gates
 
@@ -195,8 +209,8 @@ line, and the Summary reads like a person wrote it. Then ask:
 1. **Recruiter:** in ten seconds, can you see the stack, the seniority and the biggest result?
 2. **Hiring manager:** does every role show what changed and his part in it?
 3. **Hiring manager:** is his ownership clear, with no title or claim a reference would contradict?
-4. **Senior engineer:** could he answer "tell me about this" on every line, and is AI supporting the
-   core rather than replacing it?
+4. **Senior engineer:** could he answer "tell me about this" on every line, and does every AI claim
+   point to something that shipped and what it changed?
 5. **All three:** do the earlier roles say what he built, with what, and what came of it?
 
 Fix what fails. What cannot be fixed without a new fact goes in the report as a question to him.

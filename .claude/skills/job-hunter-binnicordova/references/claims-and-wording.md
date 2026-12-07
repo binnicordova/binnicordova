@@ -39,7 +39,7 @@ PDF or confirmed (NestJS, Azure, PostgreSQL, PHP, Kafka, Terraform ...) follows 
 
 ## Equivalents that are real
 
-Jenkins, Bitrise, GitHub Actions and EAS for Fastlane. Claude Code and a supervised Claude Agent
+Jenkins, Bitrise, GitHub Actions and EAS for Fastlane. Claude Code and a Claude Agent
 SDK multi-agent system for GitHub Copilot or "AI coding tools". Serverless event-driven AWS
 microservices for containerized services. AWS API Gateway, SNS/SQS, Cognito, KMS and CloudWatch
 for their Azure counterparts. Datadog and CloudWatch for other observability tools.
@@ -100,9 +100,11 @@ reviewer at Coca-Cola, owned store releases and mentored at Itaú and Platanitos
 developers at Platanitos. A reviewer asking for "technical leadership" or "architecture decisions"
 gets exactly this and no more: a reference check is worth more than a stronger verb.
 
-**AI complements the mobile core.** Frame it as what makes the mobile work faster, with its real
-result (support tasks automated, Jira tickets taken to released changes under his sign-off). Keep the
-Coca-Cola AI work in that role's bullets when the posting values it, but below the offline rebuild.
+**Agents with their results.** Since 2026-12-07 the base leads with agents for FDE and AI roles.
+State each with its real result: support tasks automated with a Claude multi-agent system, and a
+multi-agent system he trained and configured that took Jira tickets and released fixes on its own.
+In the Coca-Cola role the offline rebuild stays the first bullet (its number is the strongest); the
+agent bullets follow it. On `#mobile-first` variants AI is a complement and sits lower.
 
 **Earlier roles.** Name the stack, the team and the result. Where a role has no number, ask him;
 do not invent one, and say so in the report if the answer is that none exists.
@@ -114,7 +116,7 @@ PDF and this table differ, ask him which is current.
 
 | Role | Say | Never say |
 |---|---|---|
-| Coca-Cola | Offline orders from zero to 500+ a month after the Sep 2026 release, 10% of sellers on the new app. Claude AI support agents took over the team's support responsibility, moving its effort to development. Agents took Jira tickets with clear definitions or fixes and released the code. Whether each release was signed off is unsettled: the base resume says signed off, he said on 2026-11-06 "automatically without supervision", so leave it out of variants until he settles it. | 1,350,000+ orders as the result of his rebuild (that is the platform's volume). "All" support tasks, unless he can name them. People leadership. |
+| Coca-Cola | Offline orders from zero to 500+ a month after the Sep 2026 release, 10% of sellers on the new app. Claude AI support agents took over the team's support responsibility, moving its effort to development. Settled 2026-12-07 (his words): after he trained and configured them, the agents took Jira tickets and released fixes with no human in the loop. Write "trained and configured ... released fixes to their definitions on its own". The role is current: Apr 2025 - Present. | 1,350,000+ orders as the result of his rebuild (that is the platform's volume). "All" support tasks, unless he can name them. People leadership. |
 | NFL+ | Native Android module adding the NFL+ catalog to the Fire TV home screen. Stabilized the video player. Recoil to Jotai. The NFL app grew from 50M+ to 100M+ downloads "during his time". | That he grew the app. A startup or memory percentage: he has none. |
 | Itaú | Joined at the start and helped build the ITU app: zero to 50,000+ downloads by Feb 2024 (100,000+ today). Owned store releases, mentored new engineers. The descriptor's 100,000+ users is the app today. | That he built it alone, or took it to 100,000+. |
 | Platanitos | Led a team of three through the migration. Zero to 500,000+ downloads by Dec 2021 (1,000,000 today). Owned store releases, mentored the team. | "Surpassed 1,000,000 downloads" as his result. |
