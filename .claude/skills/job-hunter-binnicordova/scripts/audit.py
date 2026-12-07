@@ -29,8 +29,10 @@ WARN
     one-word orphan lines, a nearly empty page 2
   - presentation (reviewer feedback, 2026-11-02): a role with no measured result,
     an earlier role with fewer than 2 bullets, a role bullet over 2 lines, a long
-    Summary, and AI leading the headline, the Summary or the Skills rows on a
-    posting that is not AI-first (put "#ai-first" in the keywords file if it is)
+    Summary, and, on a variant marked "#mobile-first" in its keywords file only,
+    AI leading the headline, the Summary or the Skills rows. Since 2026-12-07
+    agents lead by default (Forward Deployed and AI roles); "#ai-first" is
+    still accepted and changes nothing.
 """
 import argparse, os, re, subprocess, sys
 
@@ -163,16 +165,16 @@ def section_lines(lay, start, end=None):
     return [l for l in lines[i + 1: j] if l.strip()]
 
 
-def presentation(lay, ai_first):
+def presentation(lay, mobile_first):
     """Warnings for the reviewer's points that can be checked on the text layer."""
     out = []
     summary = section_lines(lay, HEADINGS[0], HEADINGS[1])
     if len(summary) > 12:
         out.append(f"Summary runs {len(summary)} lines; keep it to 4 or 5 bullets, about 10 lines")
-    if not ai_first:
+    if mobile_first:
         head = [l for l in lay.replace("\f", "\n").splitlines() if l.strip()]
         if len(head) > 1 and AI_WORDS.search(head[1]):
-            out.append(f"AI in the headline on a posting that is not AI-first: {head[1].strip()}")
+            out.append(f"AI in the headline of a #mobile-first variant: {head[1].strip()}")
         if summary and AI_WORDS.search(" ".join(summary[:2])):
             out.append("the Summary opens with AI; lead with the mobile core and keep AI last")
         rows = section_lines(lay, HEADINGS[3])
@@ -334,9 +336,9 @@ def main():
     lay = pdftext(a.variant, layout=True)
     pg = lay.split("\f")
     if not a.cover:
-        ai_first = bool(a.keywords and os.path.exists(a.keywords) and re.search(
-            r"^\s*#ai-first", open(a.keywords, encoding="utf-8").read(), re.I | re.M))
-        warns.extend(presentation(lay, ai_first))
+        mobile_first = bool(a.keywords and os.path.exists(a.keywords) and re.search(
+            r"^\s*#mobile-first", open(a.keywords, encoding="utf-8").read(), re.I | re.M))
+        warns.extend(presentation(lay, mobile_first))
     if not a.cover and len(pg) >= 2 and pg[1].strip():
         lines2 = [l for l in pg[1].splitlines() if l.strip()]
         if len(lines2) < 12:
