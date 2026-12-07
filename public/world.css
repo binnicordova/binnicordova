@@ -585,6 +585,7 @@ h2 {
   color: #91919a;
 }
 .avail b { color: var(--sc-ink-soft); font-weight: 500; }
+.avail a { color: var(--sc-ink-soft); text-decoration: underline; text-underline-offset: 2px; }
 
 .card__note {
   margin: 0.8rem 0 0;

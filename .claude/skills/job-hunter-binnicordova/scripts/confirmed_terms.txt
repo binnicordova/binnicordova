@@ -102,3 +102,12 @@ BRASPER
 Jetpack Compose
 TDD
 DDD
+# Confirmed 2026-12-03, no employer named: JWT, MFA, OTP, PKCE, Cognito user pools.
+JWT
+MFA
+OTP
+one-time
+PKCE
+Authorization Code
+user pools
+PingOne
