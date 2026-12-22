@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>LinkedIn banner 1584x396</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600&family=Geist+Mono:wght@400;500&display=block" rel="stylesheet">
+<style>
+  /* Same palette as binnicordova.com (scrollcraft.css). */
+  :root {
+    --canvas: #08090b;
+    --ink: #f4f2ef;
+    --ink-soft: #9a9ba1;
+    --accent: #d8ff3e;
+  }
+  html, body { margin: 0; padding: 0; background: var(--canvas); }
+  .banner {
+    position: relative;
+    width: 1584px;
+    height: 396px;
+    overflow: hidden;
+    background: var(--canvas);
+    color: var(--ink);
+  }
+  /* Text stays right of the profile photo (desktop covers roughly x 47-347, lower half). */
+  .copy {
+    position: absolute;
+    left: 440px;
+    top: 78px;
+    width: 620px;
+  }
+  .kicker {
+    font: 500 14px/1 "Geist Mono", ui-monospace, monospace;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  h1 {
+    margin: 22px 0 0;
+    font: 600 47px/1.07 "Instrument Sans", system-ui, sans-serif;
+    letter-spacing: -0.025em;
+    color: var(--ink);
+  }
+  .url {
+    margin-top: 26px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font: 500 24px/1 "Geist Mono", ui-monospace, monospace;
+    color: var(--accent);
+  }
+  .url::before {
+    content: "";
+    width: 34px;
+    height: 3px;
+    background: var(--accent);
+  }
+  /* 1,434 agent runs, one dot each: 1,397 finished, 37 failed (97.4%). */
+  .runs {
+    position: absolute;
+    left: 1100px;
+    top: 92px;
+  }
+  canvas { display: block; }
+  .runs p {
+    margin: 14px 0 0;
+    font: 400 13px/1.3 "Geist Mono", ui-monospace, monospace;
+    letter-spacing: 0.02em;
+    color: var(--ink-soft);
+  }
+</style>
+</head>
+<body>
+<div class="banner">
+  <div class="copy">
+    <div class="kicker">Open to Forward Deployed roles &middot; Canada, US, Europe, LATAM</div>
+    <h1>I put AI agents to work<br>in real businesses,<br>with checks you can audit.</h1>
+    <div class="url">binnicordova.com</div>
+  </div>
+  <div class="runs">
+    <canvas id="runs" width="246" height="210"></canvas>
+    <p>1,434 agent runs &middot; 97.4% finished</p>
+  </div>
+</div>
+<script>
+  const total = 1434, failed = 37, cols = 41, pitch = 6, dot = 4;
+  const c = document.getElementById("runs");
+  const ctx = c.getContext("2d");
+  // Seeded shuffle so the failed runs land in the same places on every render.
+  let seed = 20261214;
+  const rand = () => (seed = (seed * 1664525 + 1013904223) % 4294967296) / 4294967296;
+  const bad = new Set();
+  while (bad.size < failed) bad.add(Math.floor(rand() * total));
+  for (let i = 0; i < total; i++) {
+    const x = (i % cols) * pitch, y = Math.floor(i / cols) * pitch;
+    ctx.fillStyle = bad.has(i) ? "rgba(154,155,161,0.30)" : "rgba(216,255,62,0.88)";
+    ctx.fillRect(x, y, dot, dot);
+  }
+</script>
+</body>
+</html>

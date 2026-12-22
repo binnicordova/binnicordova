@@ -140,8 +140,20 @@
   Feb 2024 (100,000+ today; the descriptor's "100,000+ users" is the app today).
   Platanitos: zero to 500,000+ downloads by Dec 2021 (1,000,000 today); the old
   bullet "surpassed 1,000,000 downloads" read as his result and is gone.
-  COCA-COLA IS CURRENT (2026-12-07, his words: still ongoing, actively
-  looking for a new project): dates read Apr 2025 - Present.
+  COCA-COLA ENDED DEC 2026 (his answer, 2026-12-20; supersedes the 2026-12-07
+  "still ongoing"): dates read Apr 2025 - Dec 2026 and every bullet is past
+  tense. AGENT TEAM (2026-12-20, figures from his Dec 14 post): 9 Claude agents
+  on Multica worked Coca-Cola Jira tickets under his orchestration, Aug 14 to
+  Dec 14 2026: 346 tickets, 1,434 runs, 97.4% of runs without failure. The
+  human step is mixed by risk: low-risk tickets with a clear definition shipped
+  on their own, he reviewed and merged the rest. Guardrails: read-only
+  production access; QA and reviewer agents approve the same commit only with a
+  real-device recording. Never "3,500+ runs" (unconfirmed).
+  ALSO CONFIRMED 2026-12-20: a Python service in production (no FastAPI,
+  Pydantic or pytest), Docker, token/cost/latency tracking of LLM runs, and
+  discovery, demos and signed-off estimates with the Platanitos business team.
+  NOT confirmed: embeddings/RAG, eval sets, LLM tracing tools, injection/PII
+  guardrails, on-call, Kubernetes.
   Coca-Cola: offline orders from zero to 500+ a month after the Sep 2026
   release, with 10% of sellers on the new app. GPI: 500+ patient record forms
   built with Angular 2, Bootstrap and SQL in a system that had none. NFL+: the
@@ -310,22 +322,23 @@
 <ul>
   <li>I'm a full-stack engineer with 8+ years shipping TypeScript, React Native, and AWS serverless products for Coca-Cola, NFL+, Ita&uacute;, and Platanitos, across five countries and four languages.</li>
   <li>I take a problem from the first conversation to production: I took Coca-Cola's offline ordering from zero to 500+ orders a month, and helped grow Ita&uacute;'s ITU app to 50,000+ downloads and Platanitos to 500,000+.</li>
-  <li>I put LLM agents to work in real systems: Claude multi-agent systems that took over support tasks and shipped Jira fixes at Coca-Cola, and 3 AI products in 2026, one built with a remittance client.</li>
-  <li>I work closely with people: I've led a team of three, mentored engineers, owned store releases, and refined my designs with architects, product, and QA.</li>
+  <li>I put LLM agents to work in real systems: a team of 9 Claude agents I ran took on 346 Coca-Cola Jira tickets in four months, and I built 3 AI products in 2026, one with a remittance client.</li>
+  <li>I work closely with people: I've run discovery with business teams, demoed to leadership, led a team of three, mentored engineers, and refined my designs with architects, product, and QA.</li>
 </ul>
 
 <h2>PROFESSIONAL EXPERIENCE</h2>
 
 <div class="job">
   <div class="job__head"><span>The Coca-Cola Company</span><span class="job__loc">USA</span></div>
-  <div class="job__sub"><span class="job__role">Senior Full-Stack Software Engineer</span><span class="job__dates">Apr 2025 - Present</span></div>
+  <div class="job__sub"><span class="job__role">Senior Full-Stack Software Engineer</span><span class="job__dates">Apr 2025 - Dec 2026</span></div>
   <p class="job__note">miMarket, a B2B field-sales platform: 1,500+ sellers across Peru, Chile, Argentina, Paraguay, and Brazil place 1,350,000+ orders a month to Coca-Cola clients, on unreliable connections and in three languages.</p>
   <ul>
     <li>Rebuilt the React Native app offline-first on a SQLCipher encrypted SQLite database while sellers kept using the legacy app; offline orders went from zero to 500+ a month after the Sep 2026 release, with 10% of sellers on it.</li>
     <li>Automated the support team's tasks with a Claude multi-agent system, freeing the team to build the product.</li>
-    <li>Trained and configured a multi-agent system (Multica.ai, Paperclip.ing) on the Claude Agent SDK that took Jira tickets and released fixes to their definitions on its own.</li>
-    <li>Propose and implement serverless microservices on AWS (Lambda, API Gateway, DynamoDB, SNS/SQS), refining designs with a software architect.</li>
-    <li>Build Swift and Kotlin modules (Expo Modules, Turbo Modules) for biometrics, encrypted storage, and hardware.</li>
+    <li>Trained and ran a team of 9 Claude agents (Multica.ai, Paperclip.ing, Claude Agent SDK) on our Jira tickets: 346 tickets and 1,434 runs in four months, 97.4% of runs without failure; low-risk tickets with a clear definition shipped on their own, and I reviewed and merged the rest.</li>
+    <li>Set the guardrails: read-only production access, and no commit approved without a real-device recording.</li>
+    <li>Proposed and implemented serverless microservices on AWS (Lambda, API Gateway, DynamoDB, SNS/SQS), refining designs with a software architect.</li>
+    <li>Built Swift and Kotlin modules (Expo Modules, Turbo Modules) for biometrics, encrypted storage, and hardware.</li>
   </ul>
 </div>
 
@@ -357,6 +370,7 @@
   <div class="job__sub"><span class="job__role">Full-Stack Software Engineer</span><span class="job__dates">Mar 2019 - Dec 2021</span></div>
   <p class="job__note">Platanitos, Peru's leading fashion and footwear e-commerce platform, trading across more than one Latin American market.</p>
   <ul>
+    <li>Ran discovery with the business team, demoed to leadership, and wrote the estimates they signed off on.</li>
     <li>Led a team of three developers through the migration from a legacy web platform to React Native and Expo, shipping one codebase to iOS, Android, and Huawei devices.</li>
     <li>Grew the app from zero to 500,000+ downloads by Dec 2021 (1,000,000 today) and owned its releases.</li>
     <li>Implemented end-to-end shopping, payments, product search, push notifications, and authentication with Mercado Pago, Algolia, Firebase, and Firestore on Google Cloud Platform.</li>
@@ -403,10 +417,10 @@
 </div>
 
 <h2>SKILLS</h2>
-<p><b>AI &amp; Agents:</b> Claude Code, Claude Agent SDK, multi-agent orchestration, LangGraph, LangChain, LLM APIs from TypeScript, tool calling, structured outputs, MCP servers, spec-driven development, on-device AI</p>
-<p><b>Full-Stack &amp; Mobile:</b> TypeScript, JavaScript, Node.js, SQL, Swift, Kotlin; React Native, Expo (managed and bare), Expo Modules, Turbo Modules, offline-first, SQLCipher SQLite; Redux, Zustand, Jotai; Angular</p>
+<p><b>AI &amp; Agents:</b> Claude Code, Claude Agent SDK, multi-agent orchestration, LangGraph, LangChain, LLM APIs from TypeScript, tool calling, structured outputs, MCP servers; token, cost, and latency tracking; spec-driven development, on-device AI</p>
+<p><b>Full-Stack &amp; Mobile:</b> TypeScript, JavaScript, Node.js, Python, SQL, Swift, Kotlin; React Native, Expo (managed and bare), Expo Modules, Turbo Modules, offline-first, SQLCipher SQLite; Redux, Zustand, Jotai; Angular</p>
 <p><b>Cloud:</b> AWS (Lambda, API Gateway with REST and GraphQL, DynamoDB, S3, SNS, SQS, Cognito, KMS, CloudWatch); serverless microservices; WebSockets; Google Cloud (Cloud Run, Firestore), Firebase</p>
-<p><b>Delivery &amp; Testing:</b> Jest, Appium; GitHub Actions, EAS Update (over-the-air), Bitrise, Jenkins, App Store Connect</p>
+<p><b>Delivery &amp; Testing:</b> Jest, Appium; Docker, GitHub Actions, EAS Update (over-the-air), Bitrise, Jenkins, App Store Connect</p>
 <p><b>Languages:</b> Spanish (Native), English (Advanced), Italian (Fluent), French (Basic), German (Basic)</p>
 
 </body>

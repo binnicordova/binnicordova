@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Senior Full-Stack Software Engineer</strong> · AI agents, TypeScript, React Native, AWS<br>
-  Open to <strong>Forward Deployed Engineer</strong> roles · 🇨🇦 Moving to Vancouver in Q1 2027
+  Open to <strong>Forward Deployed Engineer</strong> roles · 🌐 Canada, US, Europe, LATAM
 </p>
 
 <p align="center">
@@ -26,8 +26,8 @@ I take a problem from the first conversation to production, and lately I put LLM
 
 - 🧰 **8+ years shipping** TypeScript, React Native and AWS serverless products for Coca-Cola, NFL+, Itaú and Platanitos, in 5 countries and 4 languages.
 - 📈 **Zero to scale.** I took Coca-Cola's offline ordering from 0 to 500+ orders a month, and helped grow Itaú's ITU app to 50K+ downloads and Platanitos to 500K+.
-- 🤖 **Agents in real systems.** At Coca-Cola I trained and configured Claude multi-agent systems (Claude Agent SDK, Multica.ai, Paperclip.ing) that took over the support team's tasks and shipped Jira fixes on their own.
-- 🤝 **With people, not just code.** I've led a team of three, mentored engineers, owned store releases, and refined my designs with architects, product and QA.
+- 🤖 **Agents in real systems.** At Coca-Cola I trained and ran a team of 9 Claude agents (Claude Agent SDK, Multica.ai, Paperclip.ing): 346 Jira tickets in four months, 97.4% of runs without failure. Low-risk tickets shipped on their own; I reviewed and merged the rest. Another Claude multi-agent system took over the support team's tasks.
+- 🤝 **With people, not just code.** I've run discovery with business teams, demoed to leadership, led a team of three, mentored engineers, owned store releases, and refined my designs with architects, product and QA.
 
 ### Recent AI work (2026)
 
@@ -41,10 +41,10 @@ I take a problem from the first conversation to production, and lately I put LLM
 
 | Product | Role | What changed |
 |---|---|---|
-| **miMarket** · Coca-Cola | Senior Full-Stack · 2025–present | Rebuilt offline-first for 1,500+ field sellers placing 1.35M+ orders a month; offline orders 0 to 500+/month; AWS serverless microservices |
+| **miMarket** · Coca-Cola | Senior Full-Stack · 2025–2026 | Rebuilt offline-first for 1,500+ field sellers placing 1.35M+ orders a month; offline orders 0 to 500+/month; AWS serverless microservices |
 | **[NFL+](https://apps.apple.com/us/app/nfl/id389781154)** | Senior Software Engineer · 2024–2025 | Fire TV home-screen catalog module, video player stabilized, Recoil to Jotai |
 | **[Itaú ITU](https://apps.apple.com/cl/app/itu-cuenta-corriente-digital/id1620586910)** | Software Engineer · 2021–2024 | Founding team, 0 to 50K+ downloads, biometric auth, 90%+ test coverage |
-| **[Platanitos](https://apps.apple.com/pe/app/platanitos/id1093153586)** | Full-Stack · 2019–2021 | Led a team of 3, 0 to 500K+ downloads, one codebase for iOS, Android and Huawei |
+| **[Platanitos](https://apps.apple.com/pe/app/platanitos/id1093153586)** | Full-Stack · 2019–2021 | Ran discovery with the business team, led a team of 3, 0 to 500K+ downloads, one codebase for iOS, Android and Huawei |
 | **[Gruppo GPI](https://www.gpigroup.com/)** | Software Engineer · 2018–2019 | 500+ patient record forms for hospitals across Europe |
 
 ### Things you can install
@@ -69,4 +69,4 @@ I take a problem from the first conversation to production, and lately I put LLM
 
 📧 [binni.2000.cordova@gmail.com](mailto:binni.2000.cordova@gmail.com) · 📞 [+1 650 374 4225](tel:+16503744225)
 
-<sub>Moving to Canada in Q1 2027 through VanHack's <a href="https://vanhack.com/movetocanada">Move to Canada program</a>. VanHack is my employer of record and runs the work permit, so the company files no sponsorship and I cover VanHack's fees and my own relocation. Base from CA$150,000.</sub>
+<sub>Open to remote, hybrid or on-site roles, with relocation, in Canada, the US, Europe and Latin America. Forward Deployed Engineer comes first.</sub>

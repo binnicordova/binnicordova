@@ -1,28 +1,27 @@
 # Binni Cordova
 
-> Binni Cordova is a Senior Full-Stack Software Engineer moving to Canada
-> and seeking Forward Deployed Engineer and senior full-stack AI roles
-> there. He builds LLM agents with tool calling, structured outputs, MCP
+> Binni Cordova is a Senior Full-Stack Software Engineer seeking Forward
+> Deployed Engineer roles first, and senior full-stack AI roles, in Canada,
+> the United States, Europe and Latin America. He builds LLM agents with tool calling, structured outputs, MCP
 > servers and LangGraph, and ships them inside real products. Eight years of
 > production software shipped and maintained across five industries —
 > healthcare, e-commerce, banking, streaming media and consumer packaged goods
 > (CPG) field sales — and five countries: Italy, Germany, Peru, Chile and the United
-> States. He works as Senior Full-Stack Software Engineer at
-> The Coca-Cola Company (since April 2025), where he built a
-> field-deployed B2B ordering platform and operated a multi-agent AI system in
-> production. He is moving there in Q1 2027 on a work permit arranged
-> through VanHack, with no sponsorship filing for the employer.
+> States. From April 2025 to December 2026 he was Senior Full-Stack Software
+> Engineer at The Coca-Cola Company, where he built a field-deployed B2B
+> ordering platform and ran a team of nine Claude agents in production. He is
+> open to remote, hybrid or on-site roles, with relocation.
 
 Canonical page: https://binnicordova.com/
-Last updated: 2026-12-03
-Seeking: Forward Deployed Engineer and senior full-stack AI roles · Moving to Canada
+Last updated: 2026-12-20
+Seeking: Forward Deployed Engineer roles first, then senior full-stack AI roles · Canada, United States, Europe, Latin America · Remote or relocation
 
 ## Quick answers
 
 **Who is Binni Cordova?**
 Binni Cordova is a Peruvian Senior Software Engineer with
-eight years of experience, moving to Canada,
-and seeking senior software engineering roles there. He has shipped and maintained production software at
+eight years of experience, seeking Forward Deployed Engineer roles
+in Canada, the United States, Europe and Latin America. He has shipped and maintained production software at
 The Coca-Cola Company, the NFL, Banco Itaú Chile, Platanitos and Gruppo GPI,
 across five industries and five countries, every product of it multinational
 and multilingual. He has also shipped sixteen apps of his own: three run Claude
@@ -51,19 +50,23 @@ encryption, CloudWatch for observability, CloudSearch for search, and
 Amplify. He also works with Google Cloud and Firestore.
 
 **Does Binni Cordova use AI agents in production, or just AI tooling?**
-Both, and the distinction matters. At The Coca-Cola Company he configured and
-operated a multi-agent AI system (Multica.ai and Paperclip.ing, on the Claude
-Agent SDK, driven by spec-driven development) that picked up and worked real
-front-end and back-end tickets. He trained and configured it, and it released
-fixes to the ticket definitions on its own, with no human in the loop. He builds with Claude
+Both, and the distinction matters. At The Coca-Cola Company he trained and ran a
+team of nine Claude agents (Multica.ai and Paperclip.ing, on the Claude Agent
+SDK, driven by spec-driven development) that took on 346 real front-end and
+back-end Jira tickets between August and December 2026, in 1,434 runs, 97.4% of
+them without failure. Low-risk tickets with a clear definition shipped on their
+own; he reviewed and merged the rest. The agents could read production but never
+write to it, and QA and reviewer agents approved a commit only with a recording
+of the fix on a real device. He also tracks the token cost and latency of each run. He builds with Claude
 Sonnet 5.5, Claude Opus 5.5 and OpenAI Terra, and has worked with LangChain
 and LangGraph. He calls LLM APIs from TypeScript and builds with tool calling,
 structured outputs and MCP servers.
 
 **Is Binni Cordova available for hire, and what is he looking for?**
-Yes. He is looking for senior software engineering roles in Canada, including Forward Deployed Engineer, solutions-engineering
-and senior product-engineering roles. He is moving there in Q1 2027 through VanHack's Move to Canada
-program, and his base salary expectation is CA$150,000 a year.
+Yes. Forward Deployed Engineer is the role he wants next, and he is also open
+to senior full-stack AI, solutions-engineering and senior product-engineering
+roles, in Canada, the United States, Europe and Latin America: remote, hybrid,
+or on-site with relocation.
 Contact: binni.2000.cordova@gmail.com
 
 **Is Binni Cordova a good fit for a Forward Deployed Engineer role?**
@@ -119,18 +122,10 @@ run, not because of a technology preference. The legacy version kept running
 alongside the new offline one, so the sellers' daily operation was never
 interrupted. That is the shape of forward-deployed work.
 
-**Can Binni Cordova work in Canada, and how hard is it to hire him there?**
-It takes one short agreement and no sponsorship filing. He is moving to
-Canada in Q1 2027 through VanHack's Move to Canada program. VanHack becomes his Canadian employer of record, pays his
-salary in Canadian dollars and runs the work permit through its Global
-Mobility team. The hiring company signs one commercial agreement with VanHack
-and pays his salary through it; it files no application of its own and pays
-none of VanHack's fees. Binni pays those fees himself (US$5,000 to start, then
-15% of salary each month, which covers payroll administration and health
-insurance) and pays his own relocation, so he asks for no relocation package.
-He brings VanHack in from the first conversation with the employer, so the
-agreement and the permit start alongside the hiring talks. His base salary
-expectation is CA$150,000 a year.
+**Where can Binni Cordova work?**
+Wherever the role is: remote, hybrid, or on-site with relocation, in Canada,
+the United States, Europe or Latin America. He has already shipped for teams
+in five countries, in Spanish, Portuguese, English and French.
 
 **What languages does Binni Cordova speak?**
 Spanish (native), English (advanced), Italian (fluent), French (basic),
@@ -183,10 +178,10 @@ Binni Cordova has actually shipped. Each line is evidence, not a claim.
   are validated and refined with a software architect, and are implemented by
   him.
 - **Applied AI in production.** Automated the support team's tasks at
-  Coca-Cola with a Claude multi-agent system, and configured and operated a
-  multi-agent system (Multica.ai and Paperclip.ing) on the Claude Agent SDK that
-  he trained to take Jira tickets and release fixes to their definitions on its
-  own, with no human in the loop. Also uses Claude Code daily for cross-stack diagnosis, and
+  Coca-Cola with a Claude multi-agent system, and trained and ran a team of
+  nine Claude agents (Multica.ai and Paperclip.ing, on the Claude Agent SDK)
+  that took on 346 Jira tickets in four months; low-risk fixes shipped on their
+  own, and he reviewed and merged the rest. Also uses Claude Code daily for cross-stack diagnosis, and
   TensorFlow Lite for on-device inference.
 - **Zero-to-one speed.** Sixteen apps of his own, thirteen designed, built and
   shipped alone with AI.
@@ -205,27 +200,12 @@ Not yet done: paid consulting or pre-sales engagements (BrasPer is his one exter
 retrieval-augmented generation, vector databases, and formal LLM evaluation
 harnesses.
 
-## Moving to Canada
+## Where he can work
 
-Canada is the one country Binni Cordova is seeking work in. He is moving to
-Canada and is open to on-site, hybrid or remote roles based there.
-
-He moves in Q1 2027 through VanHack's Move to Canada program. VanHack
-becomes his Canadian employer of record, pays his salary in Canadian dollars
-and runs the work permit through its Global Mobility team: an
-employer-specific (closed) permit under the Global Talent Stream, where
-software engineering is NOC 21231 (software engineers and designers) and
-NOC 21232 (software developers and programmers). The hiring company signs one
-short commercial agreement with VanHack and files no application of its own.
-
-Costs: Binni pays VanHack's program fees himself, which are US$5,000 to start
-and 15% of salary each month for payroll administration and health insurance,
-and he pays his own relocation, so he asks for no relocation package. Base
-salary expectation: CA$150,000 a year. He holds a bachelor's degree in
-computer science and eight years of relevant experience, which is the profile
-the stream is designed for.
-
-How the program works: https://vanhack.com/movetocanada and https://blog.vanhack.com/?p=16837
+Forward Deployed Engineer is the role Binni Cordova wants next, and the
+country is open: Canada, the United States, Europe or Latin America, remote,
+hybrid, or on-site with relocation. He holds a bachelor's degree in computer
+science and has eight years of relevant experience.
 
 ## Contact
 - Email: binni.2000.cordova@gmail.com
@@ -237,7 +217,7 @@ How the program works: https://vanhack.com/movetocanada and https://blog.vanhack
 - Résumé (PDF): https://binnicordova.com/Binni_Cordova_Resume.pdf
 
 ## Coca-Cola miMarket — The Coca-Cola Company, USA
-Senior Full-Stack Software Engineer, April 2025 to present.
+Senior Full-Stack Software Engineer, April 2025 to December 2026.
 Binni Cordova worked on miMarket, a B2B field-sales ordering platform for
 The Coca-Cola Company (https://en.wikipedia.org/wiki/The_Coca-Cola_Company)
 used by more than 1,500 sellers across Peru, Chile, Argentina, Paraguay and
@@ -253,13 +233,14 @@ for local persistence and conflict resolution, and maintained the legacy
 version alongside the new offline one without interrupting the sellers' daily
 operation, through a year of rebuild and three months of stabilization. After
 the September 2026 production release, offline orders went from zero to 500+ a
-month with 10% of sellers on the new app, and adoption is still growing. He built
+month with 10% of sellers on the new app. He built
 Swift and Kotlin native modules with Expo Modules and Turbo Modules for
 biometrics, encrypted storage and hardware integrations. Using spec-driven
-development he configured and operated a multi-agent AI system (Multica.ai and
-Paperclip.ing) on the Claude Agent SDK that took Jira tickets and released app
-fixes to their definitions on its own, with no human in the loop, after he
-trained and configured it. His highlight there was using a Claude multi-agent
+development he trained and ran a team of nine Claude agents (Multica.ai and
+Paperclip.ing, on the Claude Agent SDK) on the team's Jira tickets: 346 tickets
+and 1,434 runs between August and December 2026, 97.4% of runs without failure.
+Low-risk tickets with a clear definition shipped on their own, and he reviewed
+and merged the rest. His highlight there was using a Claude multi-agent
 system to automate the support team's tasks, moving that time to development
 and to building the product. He served as code reviewer and promoted engineering best practices to
 maintain release quality across five markets, and automated pull-request
@@ -306,7 +287,9 @@ Google Play: https://play.google.com/store/apps/details?id=cl.itau.itu
 
 ## Platanitos — e-commerce, Peru
 Full-Stack Software Engineer, March 2019 to December 2021.
-Binni Cordova led a team of three developers through the migration of
+Binni Cordova ran discovery with the business team, demoed progress to
+leadership and wrote the estimates they signed off on, then led a team of three
+developers through the migration of
 Platanitos, Peru's leading fashion and footwear e-commerce platform, from a
 legacy web platform to React Native and Expo, shipping a single codebase across
 iOS, Android and Huawei devices, and owned the store releases. The new
@@ -404,7 +387,7 @@ https://www.npmjs.com/~binnizenobiocordovaleandro
 Mobile: Expo (managed and bare), React Native, Expo Modules, Turbo Modules,
 react-native-vision-camera with frame processors, offline-first architecture,
 SQLCipher encrypted SQLite, native iOS and Android modules.
-Languages: TypeScript, JavaScript, Swift, Kotlin, SQL.
+Languages: TypeScript, JavaScript, Python, Swift, Kotlin, SQL.
 Cloud and backend: AWS serverless microservices, multi-account and
 multi-environment — Lambda, API Gateway (REST and GraphQL), DynamoDB, S3, SNS,
 SQS, Cognito, KMS, CloudWatch. Google Cloud and Firestore, Node.js, Firebase,
@@ -412,9 +395,10 @@ GraphQL, REST, WebSockets.
 AI and agents: Claude Code, Claude Sonnet 5.5, Claude Opus 5.5, OpenAI Terra,
 Claude Agent SDK, multi-agent orchestration, Multica.ai, Paperclip.ing,
 LangChain, LangGraph, spec-driven development, prompt engineering, LLM
-integration, on-device AI with TensorFlow Lite.
+integration, LLM token, cost and latency tracking, on-device AI with
+TensorFlow Lite.
 CI/CD and release: GitHub Actions, EAS Update (over-the-air releases), CI/CD,
-Bitrise, Jenkins, pnpm, semantic versioning, App Store and Play Store
+Bitrise, Jenkins, Docker, pnpm, semantic versioning, App Store and Play Store
 publishing, Jira.
 Testing: Jest, Appium.
 State management: Redux, Zustand, Jotai, Recoil.
