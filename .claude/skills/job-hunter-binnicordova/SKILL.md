@@ -158,8 +158,9 @@ Then the mechanics:
   number exactly as the PDF states it. Bullets start with a verb (present tense for ongoing
   work in the current role, past tense for finished results and prior roles), stay within two
   lines, and drop the pronoun: the verb already reads as first person.
-- Coca-Cola is his current role (still ongoing, 2026-12-07): "Apr 2025 - Present". Sep 2026 is only
-  the offline release date, never an end date.
+- Coca-Cola ENDED in Dec 2026 (his answer, 2026-12-20): "Apr 2025 - Dec 2026", every bullet past
+  tense. Sep 2026 is only the offline release date. Variants built before 2026-12-20 still say
+  "Present" and must be rebuilt before reuse.
 - Skills rows in the posting's order, labelled with its words.
 - Own apps: he has 16 (2026-11-06): 3 run Claude Opus 5.5 with Vision Camera and LLM features, and 13
   React Native and Expo apps were built alone to test architectures and paradigms. Do not add an App
