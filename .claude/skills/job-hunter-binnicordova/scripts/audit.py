@@ -73,9 +73,13 @@ WARN_PATTERNS = [
 # the Summary, in a sentence that reads as interest. Mirror of the
 # "OMITTED ON PURPOSE" paragraph in resume/resume.html plus the unconfirmed
 # list in memory (confirmed-ios-experience). Add to it when those change.
+# Python and Docker left this list on 2026-12-20: he confirmed a Python service
+# in production and Docker containers, and both are on the base PDF now.
+# FastAPI, Pydantic and pytest are still unconfirmed.
 INTEREST_ONLY = [
-    "Python", "Backend-for-Frontend", "Codex", "Cursor", "New Architecture",
-    "TurboModules", "Fabric", "JSI", "Kubernetes", "Docker", "Turborepo", "Detox",
+    "Backend-for-Frontend", "Codex", "Cursor", "New Architecture",
+    "TurboModules", "Fabric", "JSI", "Kubernetes", "Turborepo", "Detox",
+    "FastAPI", "Pydantic", "pytest", "Langfuse", "LangSmith", "pgvector",
     "certificate pinning", "SSL pinning", "Fastlane", "Xcode Cloud", "GitHub Copilot",
 ]
 INTEREST_CUE = re.compile(
